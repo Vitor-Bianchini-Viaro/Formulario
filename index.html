@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Inscrição faculdade</title>
+</head>
+<body>
+    <main>
+        <section class="inscricao-section">
+            <form method="get" action="enviarparabancodedados.php" class="inscricao">
+                <h1>Inscrição da Net.Kronos</h1>
+                <br>
+                <fieldset>
+                    <legend>Dados e informações pessoais</legend>
+
+                    <label for="nome"> Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email"> E-mail pessoal:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone"> Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+
+                    <label for="Date"> Data de nascimento</label>
+                    <input type="date" id="" name="" required>
+
+                    <label for="senha"> Senha</label>
+                    <input type="password" id="senha" name="senha" required>
+
+                    <label for="senha"> Confirmação da senha</label>
+                    <input type="password" id="senha" name="senha" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Informação Adicionais</legend>
+                
+                    <label>Horarios disponiveis:</label>
+                    <div class="checkbox.group">
+                    <label for="manhã">Manhã das 08:30 às 12:30</label>
+                    <input type="checkbox" id="manhã" name="horarios" value="manhã">
+
+                    <label for="tarde">Tarde das 13:30 às 17:30</label>
+                    <input type="checkbox" id="tarde" name="horarios" value="tarde">
+
+                    <label for="noite">Noite das 19:30 às 23:30</label>
+                    <input type="checkbox" id="noite" name="horarios" value="noite">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Cursos disponiveis</legend>
+
+                    <label for="">Escolha um curso desejado:</label>
+                    <select id="curso" name="curso" required>
+                        <option value="">Selecione um curso</option>
+                        <option value="computacao">Computação em nuvem</option>
+                        <option value="ciencias">Ciências da computação</option>
+                        <option value="engenharia">Engenharia de software</option>
+                    </select>
+
+                    <label>Modalidade preferida:</label>
+                    <div class="radio-group">
+
+                    <label for="pressencial">Pressencial:</label>
+                    <input type="radio" id="pressencial" name="modalidade" value="pressencial">
+        
+                    <label for="online">Online:</label>
+                    <input type="radio" id="online" name="modalidade" value="online">
+
+                    <label type="hibrido">Hibrido:</label>
+                    <input type="radio" id="hibrido" name="modalidade" value="hibrido">
+                    
+                    </div>
+                </fieldset>
+
+                <div class="botoes">
+                    <button type="submit">Enviar Inscrição</button>
+                </div>
+
+            </form>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 NitroTech. Todos os diretos estão reservados.</p>
+    </footer>
+</body>
+</html>
